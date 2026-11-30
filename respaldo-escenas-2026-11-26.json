@@ -1,0 +1,457 @@
+{
+ "conex.scenes": [
+  {
+   "sourceID": "",
+   "name": "Intro",
+   "id": "F528E753-B45D-4039-A5DF-A7178B3445E3",
+   "layout": "Intro / Portada",
+   "guestSourceIDs": [
+    "",
+    "",
+    ""
+   ],
+   "tickerMessages": [
+    "¿Debe seguir gago para el 2027? Comenta en el chat ! ⚽️"
+   ],
+   "layers": {
+    "clock": true,
+    "banner": true,
+    "hashtag": true,
+    "chat": true,
+    "camera": true,
+    "logo": true,
+    "liveBadge": false,
+    "nowPlaying": true,
+    "backdrop": true
+   },
+   "tickerSeeded": true,
+   "guestSourceID": "",
+   "guestNames": [
+    "",
+    "",
+    ""
+   ],
+   "headlineOverride": ""
+  },
+  {
+   "sourceID": "",
+   "name": "Escena 2 · Yo",
+   "id": "C567DC49-BA15-45C6-9304-1BFE43208EAC",
+   "layout": "Yo al centro",
+   "guestSourceIDs": [
+    "",
+    "",
+    ""
+   ],
+   "tickerMessages": [
+    "¿Debe seguir gago para el 2027? Comenta en el chat ! ⚽️",
+    "tocando un rato de musica"
+   ],
+   "layers": {
+    "clock": true,
+    "banner": true,
+    "hashtag": true,
+    "chat": true,
+    "camera": true,
+    "logo": true,
+    "liveBadge": true,
+    "nowPlaying": true,
+    "backdrop": true
+   },
+   "tickerSeeded": true,
+   "guestSourceID": "",
+   "guestNames": [
+    "",
+    "",
+    ""
+   ],
+   "headlineOverride": ""
+  },
+  {
+   "sourceID": "",
+   "name": "Streming",
+   "id": "6797EFDA-FC5D-42A8-8D0F-7260FAB38BDA",
+   "layout": "Yo al centro",
+   "guestSourceIDs": [
+    "",
+    "",
+    ""
+   ],
+   "tickerMessages": [
+    "¿Debe seguir gago para el 2027? Comenta en el chat ! ⚽️"
+   ],
+   "layers": {
+    "clock": true,
+    "banner": true,
+    "hashtag": true,
+    "chat": true,
+    "camera": true,
+    "logo": true,
+    "liveBadge": false,
+    "nowPlaying": true,
+    "backdrop": true
+   },
+   "tickerSeeded": true,
+   "guestSourceID": "",
+   "guestNames": [
+    "",
+    "",
+    ""
+   ],
+   "headlineOverride": ""
+  },
+  {
+   "sourceID": "",
+   "name": "Escena 5 · Más Invitados",
+   "id": "E8CFA1E5-7AA1-418D-AA55-4BCA8209A91B",
+   "layout": "Más Invitados (Grid 4)",
+   "guestSourceIDs": [
+    "",
+    "",
+    ""
+   ],
+   "tickerMessages": [
+    "¿Debe seguir gago para el 2027? Comenta en el chat ! ⚽️"
+   ],
+   "layers": {
+    "clock": true,
+    "banner": true,
+    "hashtag": true,
+    "chat": true,
+    "camera": true,
+    "logo": true,
+    "liveBadge": false,
+    "nowPlaying": true,
+    "backdrop": true
+   },
+   "tickerSeeded": true,
+   "guestSourceID": "",
+   "guestNames": [
+    "",
+    "",
+    ""
+   ],
+   "headlineOverride": ""
+  },
+  {
+   "sourceID": "",
+   "name": "Escena 6 · Yo protagonista",
+   "id": "7CC854D1-EA09-424E-97CC-0156C8137035",
+   "layout": "Yo protagonista (PiP)",
+   "guestSourceIDs": [
+    "",
+    "",
+    ""
+   ],
+   "tickerMessages": [
+    "¿Debe seguir gago para el 2027? Comenta en el chat ! ⚽️"
+   ],
+   "layers": {
+    "clock": true,
+    "banner": true,
+    "hashtag": true,
+    "chat": true,
+    "camera": true,
+    "logo": true,
+    "liveBadge": false,
+    "nowPlaying": true,
+    "backdrop": true
+   },
+   "tickerSeeded": true,
+   "guestSourceID": "",
+   "guestNames": [
+    "",
+    "",
+    ""
+   ],
+   "headlineOverride": ""
+  },
+  {
+   "sourceID": "",
+   "name": "Escena 7 · Entrevista",
+   "id": "C5F05FD2-D9D0-4D58-AE56-A692496E9F23",
+   "layout": "Entrevista (70/30)",
+   "guestSourceIDs": [
+    "",
+    "",
+    ""
+   ],
+   "tickerMessages": [
+    "¿Debe seguir gago para el 2027? Comenta en el chat ! ⚽️"
+   ],
+   "layers": {
+    "clock": true,
+    "banner": true,
+    "hashtag": true,
+    "chat": true,
+    "camera": true,
+    "logo": true,
+    "liveBadge": false,
+    "nowPlaying": true,
+    "backdrop": true
+   },
+   "tickerSeeded": true,
+   "guestSourceID": "",
+   "guestNames": [
+    "",
+    "",
+    ""
+   ],
+   "headlineOverride": ""
+  },
+  {
+   "sourceID": "",
+   "name": "Escena 8 · Trío",
+   "id": "FF7544F3-49C5-442B-AFC6-81E83CD56985",
+   "layout": "Trío (Yo + 2)",
+   "guestSourceIDs": [
+    "",
+    "",
+    ""
+   ],
+   "tickerMessages": [
+    "¿Debe seguir gago para el 2027? Comenta en el chat ! ⚽️"
+   ],
+   "layers": {
+    "clock": true,
+    "banner": true,
+    "hashtag": true,
+    "chat": true,
+    "camera": true,
+    "logo": true,
+    "liveBadge": false,
+    "nowPlaying": true,
+    "backdrop": true
+   },
+   "tickerSeeded": true,
+   "guestSourceID": "",
+   "guestNames": [
+    "",
+    "",
+    ""
+   ],
+   "headlineOverride": ""
+  },
+  {
+   "sourceID": "",
+   "name": "Escena 9 · Cine",
+   "id": "0B85CA88-8C70-45DD-BFE7-6A9B49B49D28",
+   "layout": "Cine 21:9",
+   "guestSourceIDs": [
+    "",
+    "",
+    ""
+   ],
+   "tickerMessages": [
+    "¿Debe seguir gago para el 2027? Comenta en el chat ! ⚽️"
+   ],
+   "layers": {
+    "clock": true,
+    "banner": true,
+    "hashtag": true,
+    "chat": true,
+    "camera": true,
+    "logo": true,
+    "liveBadge": false,
+    "nowPlaying": true,
+    "backdrop": true
+   },
+   "tickerSeeded": true,
+   "guestSourceID": "",
+   "guestNames": [
+    "",
+    "",
+    ""
+   ],
+   "headlineOverride": ""
+  },
+  {
+   "sourceID": "",
+   "name": "Escena 10 · Escenario",
+   "id": "B02B2BC7-210E-4540-97CD-939C612162A2",
+   "layout": "Escenario (panel)",
+   "guestSourceIDs": [
+    "",
+    "",
+    ""
+   ],
+   "tickerMessages": [
+    "¿Debe seguir gago para el 2027? Comenta en el chat ! ⚽️"
+   ],
+   "layers": {
+    "clock": true,
+    "banner": true,
+    "hashtag": true,
+    "chat": true,
+    "camera": true,
+    "logo": true,
+    "liveBadge": false,
+    "nowPlaying": true,
+    "backdrop": true
+   },
+   "tickerSeeded": true,
+   "guestSourceID": "",
+   "guestNames": [
+    "",
+    "",
+    ""
+   ],
+   "headlineOverride": ""
+  },
+  {
+   "sourceID": "",
+   "name": "Escena 12 · Centro",
+   "id": "EB852844-A499-4002-93FA-145FE196FC7D",
+   "layout": "Yo al centro",
+   "guestSourceIDs": [
+    "",
+    "",
+    ""
+   ],
+   "tickerMessages": [
+    "¿Debe seguir gago para el 2027? Comenta en el chat ! ⚽️"
+   ],
+   "layers": {
+    "clock": true,
+    "banner": true,
+    "hashtag": true,
+    "chat": true,
+    "camera": true,
+    "logo": true,
+    "liveBadge": false,
+    "nowPlaying": true,
+    "backdrop": true
+   },
+   "tickerSeeded": true,
+   "guestSourceID": "",
+   "guestNames": [
+    "",
+    "",
+    ""
+   ],
+   "headlineOverride": ""
+  },
+  {
+   "sourceID": "",
+   "name": "Escena 13",
+   "id": "9173B567-8262-43E6-991F-97824353A9AB",
+   "layout": "Solo Yo (Cámara)",
+   "guestSourceIDs": [
+    "",
+    "",
+    ""
+   ],
+   "tickerMessages": [],
+   "layers": {
+    "clock": true,
+    "banner": true,
+    "hashtag": true,
+    "chat": true,
+    "camera": true,
+    "logo": true,
+    "liveBadge": false,
+    "nowPlaying": true,
+    "backdrop": true
+   },
+   "tickerSeeded": true,
+   "guestSourceID": "",
+   "guestNames": [
+    "",
+    "",
+    ""
+   ],
+   "headlineOverride": ""
+  },
+  {
+   "sourceID": "",
+   "name": "Escena 11 · Solo Pantalla",
+   "id": "A13FAC1F-78E4-4163-A32F-C51060BCFDA5",
+   "layout": "Solo Pantalla",
+   "guestSourceIDs": [
+    "",
+    "",
+    ""
+   ],
+   "tickerMessages": [],
+   "layers": {
+    "clock": true,
+    "banner": true,
+    "hashtag": true,
+    "chat": true,
+    "camera": true,
+    "logo": true,
+    "liveBadge": true,
+    "nowPlaying": true,
+    "backdrop": true
+   },
+   "tickerSeeded": true,
+   "guestSourceID": "",
+   "guestNames": [
+    "",
+    "",
+    ""
+   ],
+   "headlineOverride": ""
+  },
+  {
+   "sourceID": "",
+   "name": "Escena 14",
+   "id": "D49F7A46-FE7A-438E-AA1D-39597A378048",
+   "layout": "Solo Yo (Cámara)",
+   "guestSourceIDs": [
+    "",
+    "",
+    ""
+   ],
+   "tickerMessages": [],
+   "layers": {
+    "clock": true,
+    "banner": true,
+    "hashtag": true,
+    "chat": true,
+    "camera": true,
+    "logo": true,
+    "liveBadge": true,
+    "nowPlaying": true,
+    "backdrop": true
+   },
+   "tickerSeeded": true,
+   "guestSourceID": "",
+   "guestNames": [
+    "",
+    "",
+    ""
+   ],
+   "headlineOverride": ""
+  }
+ ],
+ "conex.sceneFolders": [
+  {
+   "sceneIDs": [
+    "F528E753-B45D-4039-A5DF-A7178B3445E3",
+    "6797EFDA-FC5D-42A8-8D0F-7260FAB38BDA",
+    "E8CFA1E5-7AA1-418D-AA55-4BCA8209A91B",
+    "7CC854D1-EA09-424E-97CC-0156C8137035",
+    "C5F05FD2-D9D0-4D58-AE56-A692496E9F23",
+    "FF7544F3-49C5-442B-AFC6-81E83CD56985",
+    "0B85CA88-8C70-45DD-BFE7-6A9B49B49D28",
+    "B02B2BC7-210E-4540-97CD-939C612162A2",
+    "EB852844-A499-4002-93FA-145FE196FC7D",
+    "A13FAC1F-78E4-4163-A32F-C51060BCFDA5",
+    "D49F7A46-FE7A-438E-AA1D-39597A378048",
+    "C567DC49-BA15-45C6-9304-1BFE43208EAC"
+   ],
+   "name": "senderodelchuncho",
+   "id": "65F319BA-B311-4B34-9481-9C66340F53B7"
+  },
+  {
+   "sceneIDs": [
+    "9173B567-8262-43E6-991F-97824353A9AB"
+   ],
+   "name": "nachoenelstudio",
+   "id": "0D0F6906-415F-4B84-B030-8FCACB2A377C"
+  }
+ ],
+ "conex.selectedSceneID": "6797EFDA-FC5D-42A8-8D0F-7260FAB38BDA",
+ "conex.activeFolderID": "65F319BA-B311-4B34-9481-9C66340F53B7"
+}

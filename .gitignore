@@ -1,0 +1,4 @@
+.build/
+Fresco.app/
+.DS_Store
+*.flv

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>es</string>
+	<key>CFBundleDisplayName</key>
+	<string>Conex Studio</string>
+	<key>CFBundleExecutable</key>
+	<string>Fresco</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIconName</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>cl.ignacio.fresco</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Conex Studio</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>3.0</string>
+	<key>CFBundleVersion</key>
+	<string>3</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.video</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Conex Studio captura el audio del escritorio (Capzule, YouTube, pistas) para tu mezcla en vivo.</string>
+	<key>NSCameraReactionEffectGesturesEnabledDefault</key>
+	<false/>
+	<key>NSCameraUsageDescription</key>
+	<string>Fresco usa el iPhone como cámara del directo. Pide el tamaño del stream, no 4K, y no activa efectos.</string>
+	<key>NSCameraUseContinuityCameraDeviceType</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Fresco abre el RTMP del destino que configuraste.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>La voz del iPhone o del Mac se mezcla con el audio del escritorio.</string>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>Hace falta para el audio del Mac y, si eliges esa fuente, para la pantalla. La imagen del iPhone no lo usa.</string>
+</dict>
+</plist>
